@@ -1,0 +1,159 @@
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ===== General Styling ===== */
+body {
+  font-family: "Segoe UI", Tahoma, sans-serif;
+  background-color: #fdfdfd;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* ===== Navigation Bar ===== */
+.navbar {
+  background: #ff6f91;
+  color: #fff;
+  padding: 15px 50px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+}
+
+.navbar ul li {
+  margin-left: 20px;
+}
+
+.navbar ul li a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.navbar ul li a.active,
+.navbar ul li a:hover {
+  text-decoration: underline;
+}
+
+
+
+
+
+
+/* ===== Page Header ===== */
+.page-header {
+  background: #ffe4ec;
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.page-header h1 {
+  font-size: 40px;
+  color: #ff6f91;
+  margin-bottom: 10px;
+}
+
+.page-header p {
+  font-size: 18px;
+  color: #555;
+}
+
+/* ===== About Page Content ===== */
+.about-content {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 40px;
+  padding: 60px 50px;
+}
+
+.about-text h2 {
+  color: #ff6f91;
+  margin: 20px 0 10px;
+}
+
+.about-text p {
+  margin-bottom: 15px;
+}
+
+.about-text ul {
+  margin-left: 20px;
+}
+
+.about-text ul li {
+  margin-bottom: 8px;
+}
+
+.about-image img {
+  width: 100%;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 768px) {
+  .page-header h1 {
+    font-size: 32px;
+  }
+}
+
+footer {
+  background: #ff6f91;
+  color: #fff;
+  text-align: center;
+  padding: 15px;
+}
+
+.social-icons {
+    display: flex;
+    gap: 15px;
+}
+
+.social-icons a {
+    width: 38px;
+    height: 38px;
+    background: rgba(255,255,255,0.1);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    transition: all 0.3s ease;
+}
+
+.social-icons img {
+    width: 18px;
+    height: 18px;
+    filter: invert(1);
+}
+
+
+.social-icons a:hover {
+    background: pink;
+    transform: translateY(-4px);
+}
+
+.social-icons a:hover img {
+    filter: invert(0);
+}
+
+.footer-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    text-align: center;
+}
